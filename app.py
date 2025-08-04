@@ -1,0 +1,36 @@
+
+import function
+
+# list of dictionary
+daftar_kontak = [] 
+daftar_kontak.append({
+    "nama" : "Dimas",
+    "email" : "dimasws@gmail.com",
+    "telepon" : "0812345698"
+})
+
+# menu program
+while True:
+    print("Menu")
+    print("1. Daftar Kontak")
+    print("2. Tambah Kontak")
+    print("3. Hapus Kontak")
+    print("4. Cari Kontak")
+    print("0. keluar program")
+
+    menu = input("Pilih menu:")
+
+    if menu == "0":
+        break
+    elif menu == "1":
+        function.display_kontak(daftar_kontak)
+    elif menu =="2":
+        kontak = function.new_kontak()
+        daftar_kontak.append(kontak)
+    elif menu == "3":
+        function.hapus_kontak(daftar_kontak)
+    elif menu == "4":
+        function.cari_kontak(daftar_kontak)
+
+print("Program selesai berjalan, sampai jumpa")
+
